@@ -5,7 +5,10 @@
 
 ## Anaconda
 
+[Main Installation Page](https://docs.conda.io/projects/conda/en/latest/user-guide/install/)
+
 [Managing Environments Site Page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+
 [Miniconda Information Page](https://docs.conda.io/en/latest/miniconda.html) (Install with Homebrew) 
 
 ### Create New Environment from yml file
